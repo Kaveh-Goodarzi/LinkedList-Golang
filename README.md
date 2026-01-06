@@ -26,7 +26,7 @@ This project is designed for learning and practicing basic data structures and p
 first clone the repository:
 
 ```bash
-git clone https://github.com/Kaveh-Goodarzi/Array-in-Golang.git
+git clone https://github.com/Kaveh-Goodarzi/LinkedList-Golang.git
 ```
 
 then go to the directory:
